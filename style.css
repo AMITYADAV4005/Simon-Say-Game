@@ -1,0 +1,51 @@
+body{
+    box-sizing: border-box;
+    text-align: center;
+    background-color: whitesmoke;
+}
+
+h2{
+    padding-top: 10px;
+}
+
+.btn{
+    width: 200px;
+    height: 200px;
+    border-radius: 20%;
+    margin: 10px;
+    border: 10px solid black;
+}
+
+.btn-container{
+    display: flex;
+    justify-content: center;
+    padding-top: 15px;
+}
+
+.red{
+    background-color: red;
+}
+
+.yellow{
+    background-color: yellow;
+}
+
+.orange{
+    background-color: orange;
+}
+
+.blue{
+    background-color: blue;
+}
+
+.gameflash{
+    background-color: white;
+}
+
+.userflash{
+    background-color: white;
+}
+
+p{
+    padding-bottom: 2px;
+}
